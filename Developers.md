@@ -7,11 +7,11 @@ Describes the save file, has properties:
 * version - *the version of the save*
 ### BasePage.html
 The base page for each template, if left out the program will pull from the ridiculously ugly default BasePage.html defined in the package. Kangrat does direct string replacements, and all BasePages must have these strings in order to work correctly:
-* `<!--NODEBLOG_ROOT-->` - *the place where all the web components will be added, usually put this in the `<body>` tag*
-* `<!--NODEBLOG_IMPORT-->` - *the place where all the `<script>` and `<link>` tags will be added to import webcomponents, usually put in the `<head>` tag*
-* `[/*NODEBLOG_BINDINGS*/]` - *the place where the data parsing will occur, usually put inside an AJAX callback in order to parse the new data*
+* `<!--KANGRAT_ROOT-->` - *the place where all the web components will be added, usually put this in the `<body>` tag*
+* `<!--KANGRAT_IMPORT-->` - *the place where all the `<script>` and `<link>` tags will be added to import webcomponents, usually put in the `<head>` tag*
+* `[/*KANGRAT_BINDINGS*/]` - *the place where the data parsing will occur, usually put inside an AJAX callback in order to parse the new data*
 
-Also, in order to set up a page with an initial data set, use the query string parameter `NBData` set to the URL of the data file
+Also, in order to set up a page with an initial data set, use the query string parameter `KangratData` set to the URL of the data file
 ### /schema/
 The directory that all schemas are stored. Each schema must be saved as `<schema name>.json`. Each schema is a JSON array of fields. Fields have the properties:
 * name - *the name of the field*
